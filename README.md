@@ -21,8 +21,6 @@ My approach to engineering is grounded in **first-principles problem solving**: 
 - **Focus:** Multi-agent orchestration, LLM gateways, Document AI, browser automation
 - **Open to:** Agentic AI roles, backend engineering, startup collaborations
 
-<br clear="right" />
-
 ---
 
 ### Tech Stack
@@ -38,16 +36,33 @@ My approach to engineering is grounded in **first-principles problem solving**: 
 
 ### Selected Work
 
-| Project | What It Does | Key Proof & Stack |
-|---|---|---|
-| **[TonerHound](https://github.com/vanrajsinh650/TonerHound)** | Deterministic PDF evidence grounding: maps LLM-extracted values to exact physical bounding boxes with zero ML or API calls. | **82.25% Word F1 on ExtractBench**, 93.42% Page F1, 276/276 tests · `Python` |
-| **[BucketSpace](https://github.com/vanrajsinh650/BucketSpace)** ([Live](https://bucket-space.vercel.app)) | Client-side encrypted personal cloud storage backed by Telegram MTProto with a stateless relay. | Browser `AES-256-GCM`, 16 MB chunking, `SHA-256`, 38/38 tests · `TypeScript` `Next.js` `Node.js` |
-| **[Orbit](https://github.com/vanrajsinh650/Orbit)** | Zero-dependency local AI gateway harmonizing OpenAI, Anthropic, and Gemini API protocols with self-healing sessions. | Single `CGO_ENABLED=0` binary (~20 MB RAM) · `Go` |
-| **[DocuMorph](https://github.com/vanrajsinh650/DocuMorph)** | Structure-aware Document Image Analysis and OCR pipeline for complex multi-column Gujarati and English PDFs. | Multi-key rate-limit pooling, Tesseract fallback, TonerHound grounding · `Python` |
-| **[DecisioLens](https://github.com/vanrajsinh650/DecisioLens)** ([Live](https://decisio-lens.vercel.app)) | Black-box AI decision auditing platform using counterfactual perturbations and threshold sensitivity testing. | Explainable appeals across 9 decision thresholds · `FastAPI` `Next.js` |
-| **[AutoBot](https://github.com/vanrajsinh650/AutoBot)** | Autonomous job discovery and direct ATS application engine with deterministic seniority and stack filtering. | Multi-browser parallel scraping · `Playwright` `LangGraph` `Qdrant` |
+#### AI & Document Systems
+- **[TonerHound](https://github.com/vanrajsinh650/TonerHound)** · `Python`  
+  Deterministic PDF evidence grounding that maps LLM-extracted values to exact physical bounding boxes with zero ML or API calls.  
+  `82.25% Word F1 on ExtractBench` · `93.42% Page F1` · `276/276 tests`
+- **[DocuMorph](https://github.com/vanrajsinh650/DocuMorph)** · `Python` `Tesseract` `Groq`  
+  Structure-aware Document Image Analysis and OCR pipeline for complex multi-column Gujarati and English PDFs, using multi-key rate-limit pooling and TonerHound grounding.
+- **[DecisioLens](https://github.com/vanrajsinh650/DecisioLens)** ([Live](https://decisio-lens.vercel.app)) · `FastAPI` `Next.js`  
+  Black-box AI decision auditing platform using counterfactual perturbations and threshold sensitivity testing across 9 cutoffs with explainable appeals.
+- **[AutoBot](https://github.com/vanrajsinh650/AutoBot)** · `Playwright` `LangGraph` `Qdrant`  
+  Autonomous job discovery and direct ATS application engine featuring multi-browser parallel scraping and deterministic seniority/stack filtering.
 
-Also built: **[AffairCore](https://github.com/vanrajsinh650/AffairCore)** ([Live](https://affaircore.streamlit.app/)) · **[TraceFace](https://github.com/vanrajsinh650/TraceFace)** · **[Maplio](https://github.com/vanrajsinh650/Maplio)** · **[LeadFlow](https://github.com/vanrajsinh650/LeadFlow)** · **[Free Kaggle TPU Coding Host](https://github.com/vanrajsinh650/Free-Kaggle-TPU-v5e-8-Coding-Host-Setup-Guide)**
+#### Infrastructure & Products
+- **[Orbit](https://github.com/vanrajsinh650/Orbit)** · `Go`  
+  Zero-dependency local AI gateway harmonizing OpenAI, Anthropic, and Gemini API protocols with self-healing sessions in a single `CGO_ENABLED=0` binary (~20 MB RAM).
+- **[BucketSpace](https://github.com/vanrajsinh650/BucketSpace)** ([Live](https://bucket-space.vercel.app)) · `TypeScript` `Next.js` `Node.js`  
+  Client-side encrypted personal cloud storage backed by Telegram MTProto with browser `AES-256-GCM`, 16 MB chunking, `SHA-256` verification, and a stateless relay (`38/38 tests`).
+
+<details>
+<summary><strong>More shipped tools &amp; experiments</strong></summary>
+
+- **[AffairCore](https://github.com/vanrajsinh650/AffairCore)** ([Live](https://affaircore.streamlit.app/)): Automated current-affairs scraper, translator, and Gujarati PDF publisher built for Pragati Setu.
+- **[TraceFace](https://github.com/vanrajsinh650/TraceFace)**: Provenance-first face discovery pipeline anchoring ArcFace evidence via Merkle commitments on Ethereum Sepolia.
+- **[Maplio](https://github.com/vanrajsinh650/Maplio)**: Automated Google Maps lead extraction engine with real-time SSE log streaming and multi-sheet Excel exports.
+- **[LeadFlow](https://github.com/vanrajsinh650/LeadFlow)**: Real-time sales lead router using Weighted Round Robin and automated SLA cooldown enforcement.
+- **[Free Kaggle TPU Coding Host](https://github.com/vanrajsinh650/Free-Kaggle-TPU-v5e-8-Coding-Host-Setup-Guide)**: Guide and notebooks to serve 32B coding LLMs on free Kaggle TPU v5e-8 / Dual T4 via Cloudflare Quick Tunnels.
+
+</details>
 
 ---
 
